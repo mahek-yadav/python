@@ -41,21 +41,21 @@ print(fruits)
 fruits.extend(['apple','banana'])
 print(fruits)
 
-# a=1
-# b=1
-# print(a is b)
+a=1
+b=1
+print(a is b)
 
-# fruits= ["apple","banana"]
-# new_fruits= fruits + ["cherry"]
-# print(new_fruits)
-# fruits += ["mango"]
-# print(fruits)
-# fruits.remove("banana")
-# print(fruits)
+fruits= ["apple","banana"]
+new_fruits= fruits + ["cherry"]
+print(new_fruits)
+fruits += ["mango"]
+print(fruits)
+fruits.remove("banana")
+print(fruits)
 
-# removed_fruits= fruits.pop(1)
-# print(removed_fruits)
-# print(fruits)
+removed_fruits= fruits.pop(1)
+print(removed_fruits)
+print(fruits)
 
 # tuple and strings are immutable
 # list and dictionary(only values can be changed and not key) are mutable
